@@ -2,6 +2,10 @@ import { Link } from "react-router";
 
 interface BreadcrumbProps {
   pageTitle: string;
+  links?: {
+    name: string;
+    path: string;
+  }[];
 }
 
 const PageBreadcrumb: React.FC<BreadcrumbProps> = ({ pageTitle }) => {

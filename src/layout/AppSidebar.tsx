@@ -38,11 +38,11 @@ const navItems: NavItem[] = [
     subItems: [{ name: "Product", path: "/products", pro: false }],
   },
 
-  {
-    icon: <GridIcon />,
-    name: "Blog",
-    subItems: [{ name: "Blog", path: "/blogs", pro: false }],
-  },
+  // {
+  //   icon: <GridIcon />,
+  //   name: "Blog",
+  //   subItems: [{ name: "Blog", path: "/blogs", pro: false }],
+  // },
   // {
   //   icon: <CalenderIcon />,
   //   name: "Calendar",
@@ -61,8 +61,12 @@ const navItems: NavItem[] = [
   {
     name: "Tables",
     icon: <TableIcon />,
-    subItems: [{ name: "Basic Tables", path: "/basic-tables", pro: false }],
+    subItems: [
+      { name: "Basic Tables", path: "/basic-tables", pro: false },
+      { name: "Blogs", path: "/blogs", pro: false },
+    ],
   },
+
   // {
   //   name: "Pages",
   //   icon: <PageIcon />,
